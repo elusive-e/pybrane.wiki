@@ -6,19 +6,19 @@ Below you can find the direction PyBRANE is headed into! If anyone from Princeto
 # Princeton Abstract:
 Computational chemistry has made an immeasurable amount of contributions, such as speeding up the time to discover effective, new, drugs, and exploring how molecules interact. Computational chemistry is a critical field that drives innovation, but it is inaccessible to those who have the newest and groundbreaking ideas. Existing software costs thousands of dollars, or requires an institutional email for a free license, both of which are hard to access for high school students, people who grow into the next generation of innovators. GROMACS, for example, is free and open source but requires deep Linux and Windows subsystem knowledge that few chemists possess. CHIMERA and CHARMM are thousands of dollars for researchers unassociated with an institution, such as high schoolers looking to do complex biochemistry experiments. In order to combat this inequity, the researcher created a program to explain concepts fundamental to computational chemistry in a beginner-friendly way. A prototype is available on GitHub, and despite notable bugs and incomplete features, the program presents an opportunity to launch a discussion for further improvements and contributions to the field.
 # Development Roadmap
-We are here➡️0.0.3: First release 
-0.0.5: AMBER tools intergration
-0.0.7 OpenAI intergration
-0.0.9 Debug Atom selection
-0.1.0 All features complete
-0.1.5 Additional customization
-0.2.0 Michael 95% success rate
+* We are here➡️0.0.3: First release 
+* 0.0.5: AMBER tools intergration
+* 0.0.7 OpenAI intergration
+* 0.0.9 Debug Atom selection
+* 0.1.0 All features complete
+* 0.1.5 Additional customization
+* 0.2.0 Michael 95% success rate
 # New Research Plan and Developments
 ## Questions/Hypotheses
-Research Question(s): How can technical barriers and knowledge barriers be removed in computational chemistry in order to increase usage and access in high school environments? How can information best be structured in order to increase accessibility for high school students in computational chemistry?
-Hypotheses: Creating web-based solutions using google collaboratory or other code sharing platforms will balance functionality with usability for beginners. Embellishing the information regarding PyBRANE and writing articles about common topics in the field in plain language will reduce barriers to entry into computational chemistry. Breaking down information into manageable, specific, and relevant pieces onto the code wiki will allow for richness and minimalism, providing topical content about the issue discussed.
-Engineering Goals: Design a pipeline to let PyBRANE run on bad hardware and with as little cost as possible to the user. Create an intuitive layout that minimizes the command line, increasing productivity and confidence in computational chemistry programs. Develop a space for articles and information for beginners to become acquainted with the program and computational chemistry in plain language, with resources to expand knowledge.
-Expected outcomes: PyBRANE version 2.0 or above will effectively achieve the goals outlined and will have a 95% success rate for set tasks, opening the door to feedback for future innovations and feedback.
+> Research Question(s): How can technical barriers and knowledge barriers be removed in computational chemistry in order to increase usage and access in high school environments? How can information best be structured in order to increase accessibility for high school students in computational chemistry?
+> Hypotheses: Creating web-based solutions using google collaboratory or other code sharing platforms will balance functionality with usability for beginners. Embellishing the information regarding PyBRANE and writing articles about common topics in the field in plain language will reduce barriers to entry into computational chemistry. Breaking down information into manageable, specific, and relevant pieces onto the code wiki will allow for richness and minimalism, providing topical content about the issue discussed.
+> Engineering Goals: Design a pipeline to let PyBRANE run on bad hardware and with as little cost as possible to the user. Create an intuitive layout that minimizes the command line, increasing productivity and confidence in computational chemistry programs. Develop a space for articles and information for beginners to become acquainted with the program and computational chemistry in plain language, with resources to expand knowledge.
+> Expected outcomes: PyBRANE version 2.0 or above will effectively achieve the goals outlined and will have a 95% success rate for set tasks, opening the door to feedback for future innovations and feedback.
 # Procedures
 ## Creating AI Chatbot (MIChAEL)
 > * Register for an OpenAPI key
