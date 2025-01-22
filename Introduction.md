@@ -1,0 +1,4 @@
+- Online Resources
+- Ackowledgements
+- what it does and why
+- installing the repo
